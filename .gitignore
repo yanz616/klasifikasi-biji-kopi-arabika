@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+.venv/
+
+# Dataset mentah dan arsip zip (diambil lewat download_data.py)
+data/raw/
+*.zip
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Opsional: hapus tanda '#' di bawah jika tidak ingin meng-upload file model (.pkl) atau folder backup
+results/*/*.pkl
+backup/
