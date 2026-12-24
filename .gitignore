@@ -3,7 +3,7 @@ venv/
 .venv/
 
 # Dataset mentah dan arsip zip (diambil lewat download_data.py)
-data/raw/
+data/
 *.zip
 
 # Cache Python
@@ -16,5 +16,5 @@ Thumbs.db
 .vscode/
 
 # Opsional: hapus tanda '#' di bawah jika tidak ingin meng-upload file model (.pkl) atau folder backup
-results/*/*.pkl
+results/
 backup/
